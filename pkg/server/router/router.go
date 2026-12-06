@@ -31,7 +31,7 @@ type Manager struct {
 // NewManager creates a new Manager.
 func NewManager() *Manager {
 	return &Manager{
-		currentRouters: make(map[string]*Router),
+		currentRouters: make(map[string]*Router, 10),
 	}
 }
 
